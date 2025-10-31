@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+}
+
+body{
+    background-color: #f8b233;
+    color: #66656a;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.headline{
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+}
+
+#youtube-headline{
+    background-color: white;
+}
+
+#insta{
+    height: 80px;
+}
+
+#insta-headline{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+#linkedIn-headline{
+    background-color: white;
+}
+
+h1 {
+    display: flex;
+    flex-grow: 1;
+    text-align: center;
+
+}
+
+#trustpilot{
+    display: flex;
+    background-color: #04da8d;
+    align-items: center;
+    justify-content: center;
+}
+
+#kununu{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+
+
+img{
+    display: inline-block;
+}
+
+#trustpilot a{
+    color: #164233;
+}
+
+.adressbox{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border: 3px solid green;
+}
+
+.feedbackbox{
+    box-sizing: border-box;
+    width: 300px;
+    background-color: #DDD;
+    border: 5px solid black;
+    border-radius: 5px;
+    margin: 1rem;
+}
+
+h1{
+    text-align: center;
+}
+
+a:link{
+    text-decoration: none;
+    color: black;
+}
+
+a:visited{
+    text-decoration: none;
+    color: black;
+}
+
+p{
+    margin: 1rem;
+}
+
+
+@media (max-width: 500px) {
+
+    .feedbackbox{
+        width: 100%;
+    }
+}
