@@ -3,14 +3,13 @@
 }
 
 body{
-    background-color: #f8b233;
     color: #66656a;
 }
 
 .container{
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
 }
 
@@ -71,9 +70,9 @@ img{
 
 .adressbox{
     display: flex;
+    justify-content: center;
     flex-direction: row;
     flex-wrap: wrap;
-    border: 3px solid green;
 }
 
 .feedbackbox{
@@ -109,4 +108,9 @@ p{
     .feedbackbox{
         width: 100%;
     }
+}
+
+#qualidylogo{
+    margin-top: 2px;
+    height: 36px;
 }
